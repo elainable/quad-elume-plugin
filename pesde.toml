@@ -15,8 +15,7 @@ build_files = ["src"]
 lib = "src/init.luau"
 
 [dependencies]
-quad_types = { workspace = "qwreey/quad_types", version = "^", target = "luau" }
-type_version_check = { workspace = "qwreey/type_version_check", version = "^", target = "luau" }
+quad_base = { name = "qwreey/quad_base", version = "^4.1.0" }
+type_version_check = { name = "qwreey/type_version_check", version = "^4.1.0" }
+quad_types = { name = "qwreey/quad_types", version = "^4.1.0" }
 
-[dev_dependencies]
-quad_base = { workspace = "qwreey/quad_base", version = "^", target = "luau" }
