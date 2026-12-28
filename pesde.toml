@@ -1,4 +1,4 @@
-name = "yaeju1205/quad_elume"
+name = "elainable/quad_elume"
 version = "0.1.0"
 description = "quad elume backend"
 includes = ["src/**", "README.md", "LICENSE", "pesde.toml"]
