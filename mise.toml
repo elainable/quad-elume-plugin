@@ -1,0 +1,5 @@
+[tools]
+"github:pesde-pkg/pesde" = "0.7.4+registry.0.2.3"
+"github:JohnnyMorganz/luau-lsp" = "1.70.1"
+stylua = "2.5.2"
+

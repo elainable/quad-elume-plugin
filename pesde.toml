@@ -1,10 +1,10 @@
-name = "qwreey/quad_elume"
-version = "4.1.0"
-description = "quad Elume backend"
+name = "yaeju1205/quad_elume"
+version = "0.1.0"
+description = "quad elume backend"
 includes = ["src/**", "README.md", "LICENSE", "pesde.toml"]
 license = "MIT"
 authors = ["qwreey <me@qwreey.moe>", "yaeju1205"]
-repository = "https://github.com/qwreey/quad"
+repository = "https://github.com/elainable/quad-elume-plugin"
 
 [indices]
 default = "https://github.com/pesde-pkg/index"
