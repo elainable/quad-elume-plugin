@@ -15,7 +15,6 @@ type Record = {
 }
 type Slot = true | Record
 
-const slots: { [any]: { [string]: Slot } } = setmetatable({}, { __mode = "k" }) :: any
 const running: { [Record]: true } = {}
 
 const function lerp(from: any, to: any, alpha: number): any
@@ -31,11 +30,12 @@ const function lerp(from: any, to: any, alpha: number): any
     return if alpha >= 1 then to else from
 end
 
+-- Kept on the element itself: a record points back at its element, so a weak-keyed table would never let go
 const function slotsOf(inst: any): { [string]: Slot }
-    local found = slots[inst]
+    local found = inst._tweens
     if found == nil then
         found = {}
-        slots[inst] = found
+        inst._tweens = found
     end
     return found
 end

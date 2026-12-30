@@ -371,6 +371,7 @@ cd quad-elume && luau-analyze src/*.luau preview.luau test/*.luau
 | `spec.pointer` | 클릭 판정, 이벤트, 스크롤, 스크롤바 |
 | `spec.textbox` | TextBox 입력, 선택, 클립보드, IME |
 | `spec.tween` | Tween, Animate, 콜백 |
+| `spec.leak` | Destroy한 원소가 GC로 회수되는지 |
 
 ## 라이선스
 

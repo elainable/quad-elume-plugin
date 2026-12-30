@@ -16,6 +16,7 @@ export type InstanceBase = {
     read _destroying: { DestroyingConnection },
     read _tags: { [string]: true },
     read _attrs: { [string]: any },
+    _tweens: { [string]: any }?,
 
     [string]: any,
 }
@@ -35,6 +36,7 @@ function InstanceBase.new<T>(className: string): InstanceBase & T
         _destroying = {},
         _tags = {},
         _attrs = {},
+        _tweens = nil,
     } :: any
 end
 

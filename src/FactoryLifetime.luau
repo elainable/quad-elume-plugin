@@ -2,7 +2,9 @@ const QuadTypes = require("../luau_packages/quad_types")
 const Instance = require("./Instance")
 
 return function(quad: QuadTypes.Quad)
-    const holder: { [any]: Instance.Instance } = setmetatable({}, { __mode = "k" })
+    -- Weak both ways: inst._held already holds the value, and Luau has no ephemerons, so a strong inst
+    -- here would keep every element alive after Destroy
+    const holder: { [any]: Instance.Instance } = setmetatable({}, { __mode = "kv" }) :: any
 
     function quad.Backend.holdLifetime(inst: Instance.Instance, value: any)
         if type(inst) ~= "table" or not inst._claimed then
